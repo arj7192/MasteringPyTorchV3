@@ -2,7 +2,7 @@
 
 Run the notebooks in chapter order. Both exercises work on a Google Colab CPU runtime.
 
-1. [Rank movies with PyTorch](01_movielens_recommendations.ipynb) · [Open in Colab](https://colab.research.google.com/github/arj7192/MasteringPyTorchV3/blob/main/Chapter18/01_movielens_recommendations.ipynb). Predict ratings with two embedding tables, then compare a popularity baseline with a model trained for ranking. The notebook checks that previously rated movies stay out of the list and that the titles follow their scores.
+1. [Rank movies with PyTorch](01_movielens_recommendations.ipynb) · [Open in Colab](https://colab.research.google.com/github/arj7192/MasteringPyTorchV3/blob/main/Chapter18/01_movielens_recommendations.ipynb). Predict ratings with two embedding tables, look at the movies that model recommends, then compare it with a popularity baseline and a model trained for ranking. The notebook checks that previously rated movies stay out of the list and that the titles follow their scores.
 2. [Share and place embedding tables with TorchRec](02_torchrec_embedding_tables.ipynb) · [Open in Colab](https://colab.research.google.com/github/arj7192/MasteringPyTorchV3/blob/main/Chapter18/02_torchrec_embedding_tables.ipynb). Pool variable-length movie histories, check the vectors against plain PyTorch, and calculate how to place two larger tables on hypothetical workers. The example runs without a GPU or MovieLens.
 
 ## Running locally
