@@ -7,6 +7,6 @@ Run the notebooks in chapter order. Both exercises work on a Google Colab CPU ru
 
 ## Running locally
 
-For MovieLens, use a Python environment with PyTorch, pandas, NumPy, Matplotlib, and Jupyter. The notebook downloads MovieLens Latest Small from GroupLens on first run. See the [dataset README](https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html) for citation and usage terms.
+For MovieLens, use a Python environment with PyTorch, pandas, NumPy, Matplotlib, certifi, and Jupyter. The notebook downloads MovieLens Latest Small from GroupLens on first run. See the [dataset README](https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html) for citation and usage terms.
 
 The TorchRec notebook uses Linux with Python 3.10–3.13. Its first cell installs the matched CPU packages in a temporary environment. On macOS or Windows, open that notebook in Colab. Run each notebook from top to bottom.
